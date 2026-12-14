@@ -8,4 +8,4 @@ Set the catalog URL on a Haku instance with extension support.
 HAKU_V1_EXTENSION_CATALOG=https://github.com/satorusaka/haku-extension-catalog
 ```
 
-The [sample storage metrics extension](https://github.com/satorusaka/haku-sample-metrics) provides a read-only JSON connector, a widget, and a local provider fixture.
+The [sample storage metrics extension](https://github.com/satorusaka/haku-sample-metrics) provides extension code that reads a JSON endpoint, a widget, and a local provider fixture.
