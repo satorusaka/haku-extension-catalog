@@ -4,7 +4,9 @@
     {
       "repository": "satorusaka/haku-sample-metrics",
       "title": "Sample storage metrics",
-      "version": "2.0.0"
+      "version": "2.0.0",
+      "commit": "3d2216a788a1cc5060f69edbba60bcef35ba95c2",
+      "manifestDigest": "ba35f14406a65e36b7f901443715daeeac08585278d60fbbecc5209a813dbf33"
     }
   ]
 }
