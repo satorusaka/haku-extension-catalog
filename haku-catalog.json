@@ -7,6 +7,13 @@
       "version": "3.1.0",
       "commit": "49e08d6370ed70bd87933e62b9f2530e27937ea2",
       "manifestDigest": "7c2438f573b9aba9eff48b566fe9caa1186e5722b3b713c83057f7ab5125e087"
+    },
+    {
+      "repository": "satorusaka/haku-beszel",
+      "title": "Beszel",
+      "version": "1.0.0",
+      "commit": "e19c8bad37415602244b6552ebac0c221976ac52",
+      "manifestDigest": "a351abe8e8e14bb3cf9b8648fac55e1241658362475d04797eb6967f46b569d5"
     }
   ]
 }
