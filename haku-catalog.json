@@ -14,6 +14,13 @@
       "version": "1.0.0",
       "commit": "e19c8bad37415602244b6552ebac0c221976ac52",
       "manifestDigest": "a351abe8e8e14bb3cf9b8648fac55e1241658362475d04797eb6967f46b569d5"
+    },
+    {
+      "repository": "satorusaka/haku-arcane",
+      "title": "Arcane",
+      "version": "1.0.0",
+      "commit": "1d950bee8e4d8d9d407d1345704bf240fd6bd75d",
+      "manifestDigest": "b473ef09e3d18592c7033b97d5d0c7a013f78475ffc32163105bd75da054308f"
     }
   ]
 }
