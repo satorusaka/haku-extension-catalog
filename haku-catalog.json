@@ -11,9 +11,9 @@
     {
       "repository": "satorusaka/haku-beszel",
       "title": "Beszel",
-      "version": "1.0.0",
-      "commit": "e19c8bad37415602244b6552ebac0c221976ac52",
-      "manifestDigest": "a351abe8e8e14bb3cf9b8648fac55e1241658362475d04797eb6967f46b569d5"
+      "version": "1.1.0",
+      "commit": "f05ac2f0ad9ebd01923a755302fe29851bb43271",
+      "manifestDigest": "7a00ad5b001672940a7564be31a734cf6ce2dff4a1b62edc4f2444e3cb1905c4"
     },
     {
       "repository": "satorusaka/haku-arcane",
