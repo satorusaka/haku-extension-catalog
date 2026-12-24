@@ -21,6 +21,13 @@
       "version": "1.0.0",
       "commit": "1d950bee8e4d8d9d407d1345704bf240fd6bd75d",
       "manifestDigest": "b473ef09e3d18592c7033b97d5d0c7a013f78475ffc32163105bd75da054308f"
+    },
+    {
+      "repository": "satorusaka/haku-uptime-kuma",
+      "title": "Uptime Kuma",
+      "version": "1.0.0",
+      "commit": "6138fa59a6f8fbe9e5a140ad88aab148208b95de",
+      "manifestDigest": "fa077224e04c0f1a1027113df3d36166bcbca7158fff7cdd4296f9b564d578b2"
     }
   ]
 }
