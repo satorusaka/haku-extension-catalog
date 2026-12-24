@@ -18,9 +18,9 @@
     {
       "repository": "satorusaka/haku-arcane",
       "title": "Arcane",
-      "version": "1.0.0",
-      "commit": "1d950bee8e4d8d9d407d1345704bf240fd6bd75d",
-      "manifestDigest": "b473ef09e3d18592c7033b97d5d0c7a013f78475ffc32163105bd75da054308f"
+      "version": "1.1.0",
+      "commit": "8157ac6e62060c338f635e208498fe8678b89400",
+      "manifestDigest": "42907b31198041f939ddc5439bfcdfe4e30f8ef794bade8169fbe791a2d2b5a4"
     },
     {
       "repository": "satorusaka/haku-jellyfin",
