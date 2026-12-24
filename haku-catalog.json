@@ -11,30 +11,30 @@
     {
       "repository": "satorusaka/haku-beszel",
       "title": "Beszel",
-      "version": "1.1.0",
-      "commit": "f05ac2f0ad9ebd01923a755302fe29851bb43271",
-      "manifestDigest": "7a00ad5b001672940a7564be31a734cf6ce2dff4a1b62edc4f2444e3cb1905c4"
+      "version": "1.1.1",
+      "commit": "08de4dd3f257aa7c7559ba14c350bc7b132b4d28",
+      "manifestDigest": "dde35bbfc5f5405ec9b4bf7e19a02c0a3285258a4844e6fdbd50c94a01b35dbd"
     },
     {
       "repository": "satorusaka/haku-arcane",
       "title": "Arcane",
-      "version": "1.1.0",
-      "commit": "8157ac6e62060c338f635e208498fe8678b89400",
-      "manifestDigest": "42907b31198041f939ddc5439bfcdfe4e30f8ef794bade8169fbe791a2d2b5a4"
+      "version": "1.1.1",
+      "commit": "9b8eddf7087b97e17003187e50d42e38678126d5",
+      "manifestDigest": "3ed2e5438c502527f91253d4474345281648eac36424e4e4fe6e8b7c774a483b"
     },
     {
       "repository": "satorusaka/haku-jellyfin",
       "title": "Jellyfin",
-      "version": "1.0.1",
-      "commit": "0a43d8e8fe3ded5d2af8bc5a0cbc669226c35ca7",
-      "manifestDigest": "0fb693ebac2c7c332a6ff29542d314206ed9905dd09a2ec50be057542c73d36e"
+      "version": "1.0.2",
+      "commit": "bf4fefe7347099031f50c20aa9a5ba01ca6725e4",
+      "manifestDigest": "5e3d467333837fbbf6992daa6637a525a72734f48c99ac11e894d8ca87d2d776"
     },
     {
       "repository": "satorusaka/haku-uptime-kuma",
       "title": "Uptime Kuma",
-      "version": "1.0.1",
-      "commit": "2500f65fa5942d271ef8f44cad159dca0b16d57e",
-      "manifestDigest": "3a50e6ca9f646e4dabb11d93db66585572cab32b0b49486f8dd7980f00def8cb"
+      "version": "1.0.2",
+      "commit": "744793f093b50fc1e6264b2ce1172085f9837fd7",
+      "manifestDigest": "056f52c07e07c155fc48eb5ab8ccfbe52c182d25dea54a13b5ebd3cb0053361b"
     }
   ]
 }
