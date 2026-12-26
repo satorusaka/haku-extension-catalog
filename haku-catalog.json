@@ -42,6 +42,13 @@
       "version": "1.0.0",
       "commit": "fc85050df89942e6cecd1677b112ad4e1f774d10",
       "manifestDigest": "8ce35753796a7b795cd7b0137bd26b191a1cb0bb9fb1cf1ab60d171dd602cb02"
+    },
+    {
+      "repository": "satorusaka/haku-synology",
+      "title": "Synology",
+      "version": "1.0.0",
+      "commit": "52d3d6dbb2a09f4d44c6dd215a420359cf420eb2",
+      "manifestDigest": "5c672df2ccb49203ba219eeaa93dee796a861132d056db17c3d7c7f66faad430"
     }
   ]
 }
