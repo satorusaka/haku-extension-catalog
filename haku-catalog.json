@@ -11,9 +11,9 @@
     {
       "repository": "satorusaka/haku-beszel",
       "title": "Beszel",
-      "version": "1.1.1",
-      "commit": "08de4dd3f257aa7c7559ba14c350bc7b132b4d28",
-      "manifestDigest": "dde35bbfc5f5405ec9b4bf7e19a02c0a3285258a4844e6fdbd50c94a01b35dbd"
+      "version": "1.1.2",
+      "commit": "d355479ceb3e654ffa54b34f9d7007aca01b900f",
+      "manifestDigest": "13e9963bcaa0261212f93bca4b1a6b12615e6bcffd494df909bdff845f471178"
     },
     {
       "repository": "satorusaka/haku-arcane",
@@ -32,30 +32,30 @@
     {
       "repository": "satorusaka/haku-uptime-kuma",
       "title": "Uptime Kuma",
-      "version": "1.0.3",
-      "commit": "ecf01f96216de6b12c20a7efc2a24403c521f7fe",
-      "manifestDigest": "2cd6216fd45a7f56a3db8de0384c4a4ffd1775edce29ed9253e8f16a7abc56e4"
+      "version": "1.0.4",
+      "commit": "d098ee6c17ab9db118abdce07d80d12f38f8d1f2",
+      "manifestDigest": "b72457e3470b4e3fefe7d360f031bb1a37b8c261474013b80d36af1357bbd106"
     },
     {
       "repository": "satorusaka/haku-seerr",
       "title": "Seerr",
-      "version": "1.0.0",
-      "commit": "fc85050df89942e6cecd1677b112ad4e1f774d10",
-      "manifestDigest": "8ce35753796a7b795cd7b0137bd26b191a1cb0bb9fb1cf1ab60d171dd602cb02"
+      "version": "1.0.1",
+      "commit": "016f01cf1a681e5cf7ca5d87420966dade8e535f",
+      "manifestDigest": "a4ac1922f4533f7de16678125519eafccfe49d242042013439abc3ff9f3b854c"
     },
     {
       "repository": "satorusaka/haku-synology",
       "title": "Synology",
-      "version": "1.0.0",
-      "commit": "52d3d6dbb2a09f4d44c6dd215a420359cf420eb2",
-      "manifestDigest": "5c672df2ccb49203ba219eeaa93dee796a861132d056db17c3d7c7f66faad430"
+      "version": "1.0.1",
+      "commit": "e9185c347d9de96752b0c93d4ba8dfd34dc70d01",
+      "manifestDigest": "f592ee09af87abc61ac56f7eeab832d7bbfd813bdf0b45e579e91d3847476b05"
     },
     {
       "repository": "satorusaka/haku-qui",
       "title": "qui",
-      "version": "1.0.0",
-      "commit": "e435cb5eaaa8d7a59f9092ad00264d6ccba9bfda",
-      "manifestDigest": "88326ec5126712043ccf795b14cdd5de660fc03df4f20b8b78bd7f3cba0120d7"
+      "version": "1.0.1",
+      "commit": "082dfdf3d7903e7a576b2925350303dcc8d3b857",
+      "manifestDigest": "ee108de01c46bb05af2446731b5deaebdf5971cb53d14b31a2d635509baa43a5"
     },
     {
       "repository": "satorusaka/haku-emby",
