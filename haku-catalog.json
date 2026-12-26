@@ -67,9 +67,9 @@
     {
       "repository": "satorusaka/haku-plex",
       "title": "Plex",
-      "version": "1.0.0",
-      "commit": "09c1647b9086ccc37f5e1be04be268c1f88ce6c0",
-      "manifestDigest": "cb25bda78a8e1e447b1478b5d6c46b5024336247dde41cb688e1ae22d54e70df"
+      "version": "1.1.0",
+      "commit": "595451c7b6df8efa58da0838ac689cfa55c53b3f",
+      "manifestDigest": "2943cb305514d3236a2d25e63bf67fd725edd747345fc8b9a16f05e1efac2e2a"
     }
   ]
 }
