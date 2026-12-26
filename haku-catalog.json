@@ -35,6 +35,13 @@
       "version": "1.0.3",
       "commit": "ecf01f96216de6b12c20a7efc2a24403c521f7fe",
       "manifestDigest": "2cd6216fd45a7f56a3db8de0384c4a4ffd1775edce29ed9253e8f16a7abc56e4"
+    },
+    {
+      "repository": "satorusaka/haku-seerr",
+      "title": "Seerr",
+      "version": "1.0.0",
+      "commit": "fc85050df89942e6cecd1677b112ad4e1f774d10",
+      "manifestDigest": "8ce35753796a7b795cd7b0137bd26b191a1cb0bb9fb1cf1ab60d171dd602cb02"
     }
   ]
 }
