@@ -42,6 +42,13 @@
       "version": "1.0.0",
       "commit": "fc85050df89942e6cecd1677b112ad4e1f774d10",
       "manifestDigest": "8ce35753796a7b795cd7b0137bd26b191a1cb0bb9fb1cf1ab60d171dd602cb02"
+    },
+    {
+      "repository": "satorusaka/haku-qui",
+      "title": "qui",
+      "version": "1.0.0",
+      "commit": "e435cb5eaaa8d7a59f9092ad00264d6ccba9bfda",
+      "manifestDigest": "88326ec5126712043ccf795b14cdd5de660fc03df4f20b8b78bd7f3cba0120d7"
     }
   ]
 }
