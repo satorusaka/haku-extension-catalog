@@ -77,6 +77,13 @@
       "version": "1.0.0",
       "commit": "5a5e618d2ba96e9794013f2c6c1fa6fa2282774f",
       "manifestDigest": "4d3c3d658b6f57dfb654cd4a8c609c3a4c944a8d10bf2348e305a83f6692292c"
+    },
+    {
+      "repository": "satorusaka/haku-adguard-home",
+      "title": "AdGuard Home",
+      "version": "1.0.0",
+      "commit": "7d73627b2e51108deceb9e54724ff1e6e49be746",
+      "manifestDigest": "a020392809ec7a7d418ce8bffac5625a6a292378a7c28166284fe9a9a40bf639"
     }
   ]
 }
