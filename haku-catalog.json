@@ -60,12 +60,16 @@
     {
       "repository": "satorusaka/haku-emby",
       "title": "Emby",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "commit": "47b3b1afbf63260c8c1251546cd79d59896ed56e",
+      "manifestDigest": "cd882375d51a944bddc9151647b5ffbd69c55f190d71e510e3e1035d20f26fef"
     },
     {
       "repository": "satorusaka/haku-plex",
       "title": "Plex",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "commit": "09c1647b9086ccc37f5e1be04be268c1f88ce6c0",
+      "manifestDigest": "cb25bda78a8e1e447b1478b5d6c46b5024336247dde41cb688e1ae22d54e70df"
     }
   ]
 }
