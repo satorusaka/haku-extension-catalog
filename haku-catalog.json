@@ -11,65 +11,65 @@
     {
       "repository": "satorusaka/haku-beszel",
       "title": "Beszel",
-      "version": "1.1.2",
-      "commit": "d355479ceb3e654ffa54b34f9d7007aca01b900f",
-      "manifestDigest": "13e9963bcaa0261212f93bca4b1a6b12615e6bcffd494df909bdff845f471178"
+      "version": "1.1.3",
+      "commit": "27d62d4726e97befd47d15e7c13f6473b3e367a5",
+      "manifestDigest": "59ec13352858ca7c13899c7cfb0e6818e31e481a5320f9573542589fd4646110"
     },
     {
       "repository": "satorusaka/haku-arcane",
       "title": "Arcane",
-      "version": "1.3.1",
-      "commit": "d06738ffd7e83431e00d23cd8fdc38561402a302",
-      "manifestDigest": "a7aa8ef22279745977c832bb2236f158d2e8e6ad294030894654d7b2df1c0f9b"
+      "version": "1.3.2",
+      "commit": "c0767e7c6096f732c2daddcfcf4da07c27a3b5e8",
+      "manifestDigest": "eced07487f41cbe7b4a9895014e4e43e8589d96c68d7f7be0609b605c2b61cef"
     },
     {
       "repository": "satorusaka/haku-jellyfin",
       "title": "Jellyfin",
-      "version": "1.0.2",
-      "commit": "bf4fefe7347099031f50c20aa9a5ba01ca6725e4",
-      "manifestDigest": "5e3d467333837fbbf6992daa6637a525a72734f48c99ac11e894d8ca87d2d776"
+      "version": "1.0.3",
+      "commit": "08c325fe3249c901e246ab36f154602ab040bafe",
+      "manifestDigest": "dba22af2da39ebefb4e892288911c7e9ab19e571fc45f8d871574b6aa54a0b1f"
     },
     {
       "repository": "satorusaka/haku-uptime-kuma",
       "title": "Uptime Kuma",
-      "version": "1.0.4",
-      "commit": "d098ee6c17ab9db118abdce07d80d12f38f8d1f2",
-      "manifestDigest": "b72457e3470b4e3fefe7d360f031bb1a37b8c261474013b80d36af1357bbd106"
+      "version": "1.0.5",
+      "commit": "92a4472c91b742eccc842197d4cd2134bf81a165",
+      "manifestDigest": "32e9bf3f0a29ae1c238cc07a24d3d93b1a0afe6ecc57c052e8a633f2a722e1c8"
     },
     {
       "repository": "satorusaka/haku-seerr",
       "title": "Seerr",
-      "version": "1.0.1",
-      "commit": "016f01cf1a681e5cf7ca5d87420966dade8e535f",
-      "manifestDigest": "a4ac1922f4533f7de16678125519eafccfe49d242042013439abc3ff9f3b854c"
+      "version": "1.0.2",
+      "commit": "15f4821a4b704508a7c4533663f41fe28b31b8bc",
+      "manifestDigest": "4d894ecd69e9c09a1e55122945dffec94b7d98ac88c891352d4d0e687c37f2cd"
     },
     {
       "repository": "satorusaka/haku-synology",
       "title": "Synology",
-      "version": "1.0.1",
-      "commit": "e9185c347d9de96752b0c93d4ba8dfd34dc70d01",
-      "manifestDigest": "f592ee09af87abc61ac56f7eeab832d7bbfd813bdf0b45e579e91d3847476b05"
+      "version": "1.0.2",
+      "commit": "97442caf2dd60114dc724b9d02ad8ec439671260",
+      "manifestDigest": "a959f6bbe3b0d412cadf2400dbf330142e31bfd87fd6f46e33d107c3eb6e6690"
     },
     {
       "repository": "satorusaka/haku-qui",
       "title": "qui",
-      "version": "1.0.1",
-      "commit": "082dfdf3d7903e7a576b2925350303dcc8d3b857",
-      "manifestDigest": "ee108de01c46bb05af2446731b5deaebdf5971cb53d14b31a2d635509baa43a5"
+      "version": "1.0.2",
+      "commit": "1e6ddf8af00488306b9e45725a9c4c28ca2ff3fe",
+      "manifestDigest": "ca4075570a2dad579d82a09d4584d21a5096ed2da03f83e2af6009bb83421691"
     },
     {
       "repository": "satorusaka/haku-emby",
       "title": "Emby",
-      "version": "1.0.0",
-      "commit": "47b3b1afbf63260c8c1251546cd79d59896ed56e",
-      "manifestDigest": "cd882375d51a944bddc9151647b5ffbd69c55f190d71e510e3e1035d20f26fef"
+      "version": "1.0.1",
+      "commit": "562fc628f47e0b22040d69e8644159dd1a494185",
+      "manifestDigest": "6e5650a7f0630791b9364c772406d6783855f098dd03c61f993783d201d809d4"
     },
     {
       "repository": "satorusaka/haku-plex",
       "title": "Plex",
-      "version": "1.1.0",
-      "commit": "595451c7b6df8efa58da0838ac689cfa55c53b3f",
-      "manifestDigest": "2943cb305514d3236a2d25e63bf67fd725edd747345fc8b9a16f05e1efac2e2a"
+      "version": "1.1.1",
+      "commit": "9a5c802ae586faebbd6381bdaa50c30d028bbb3f",
+      "manifestDigest": "2340a16764a80a4d080a8036477e16c9f175d1110ba47b4238ca2ba7e64a86ca"
     },
     {
       "repository": "satorusaka/haku-anilist",
