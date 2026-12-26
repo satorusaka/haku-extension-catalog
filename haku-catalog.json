@@ -56,6 +56,16 @@
       "version": "1.0.0",
       "commit": "e435cb5eaaa8d7a59f9092ad00264d6ccba9bfda",
       "manifestDigest": "88326ec5126712043ccf795b14cdd5de660fc03df4f20b8b78bd7f3cba0120d7"
+    },
+    {
+      "repository": "satorusaka/haku-emby",
+      "title": "Emby",
+      "version": "1.0.0"
+    },
+    {
+      "repository": "satorusaka/haku-plex",
+      "title": "Plex",
+      "version": "1.0.0"
     }
   ]
 }
