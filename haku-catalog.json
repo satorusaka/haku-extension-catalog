@@ -70,6 +70,13 @@
       "version": "1.1.0",
       "commit": "595451c7b6df8efa58da0838ac689cfa55c53b3f",
       "manifestDigest": "2943cb305514d3236a2d25e63bf67fd725edd747345fc8b9a16f05e1efac2e2a"
+    },
+    {
+      "repository": "satorusaka/haku-anilist",
+      "title": "AniList (unofficial)",
+      "version": "1.0.0",
+      "commit": "5a5e618d2ba96e9794013f2c6c1fa6fa2282774f",
+      "manifestDigest": "4d3c3d658b6f57dfb654cd4a8c609c3a4c944a8d10bf2348e305a83f6692292c"
     }
   ]
 }
