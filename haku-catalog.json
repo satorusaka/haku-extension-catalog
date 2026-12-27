@@ -84,6 +84,13 @@
       "version": "1.0.0",
       "commit": "7d73627b2e51108deceb9e54724ff1e6e49be746",
       "manifestDigest": "a020392809ec7a7d418ce8bffac5625a6a292378a7c28166284fe9a9a40bf639"
+    },
+    {
+      "repository": "satorusaka/haku-music-assistant",
+      "title": "Music Assistant",
+      "version": "1.0.0",
+      "commit": "75146d0576b7adfbbe44280819a47acdfe46ebbb",
+      "manifestDigest": "2f4623e9d1e6b7a997c92f695c0fccd92ab8a7b6ae4359689879656d35cd0f77"
     }
   ]
 }
