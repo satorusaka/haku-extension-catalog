@@ -74,9 +74,9 @@
     {
       "repository": "satorusaka/haku-anilist",
       "title": "AniList (unofficial)",
-      "version": "1.0.0",
-      "commit": "5a5e618d2ba96e9794013f2c6c1fa6fa2282774f",
-      "manifestDigest": "4d3c3d658b6f57dfb654cd4a8c609c3a4c944a8d10bf2348e305a83f6692292c"
+      "version": "1.0.1",
+      "commit": "b26b51da1ca3b0f58c0722488e2b185b1ef87c23",
+      "manifestDigest": "7907066195b6ea5d55cc528b3ad6dc3d925ea2a12dcae5bb514bcbc377726278"
     },
     {
       "repository": "satorusaka/haku-adguard-home",
