@@ -4,93 +4,93 @@
     {
       "repository": "satorusaka/haku-sample-metrics",
       "title": "Sample storage metrics",
-      "version": "3.2.0",
-      "commit": "00e14efa6e825eed2849ec24910cafe54680acae",
-      "manifestDigest": "4fbfa651b1ce990a57a00099a424fe4c9392a1009adb63efd6402a1298c5d017"
+      "version": "3.3.0",
+      "commit": "bfe91e7cbbd67b2d619b9be39f20844a4ae48ec6",
+      "manifestDigest": "7c912d31ed2134154c0df2cf938af540b45acd9c4be534479b4a16bd9e2ef49e"
     },
     {
       "repository": "satorusaka/haku-beszel",
       "title": "Beszel",
-      "version": "1.1.3",
-      "commit": "27d62d4726e97befd47d15e7c13f6473b3e367a5",
-      "manifestDigest": "59ec13352858ca7c13899c7cfb0e6818e31e481a5320f9573542589fd4646110"
+      "version": "1.2.0",
+      "commit": "db4fb9f90d5bf377a2c5fbd0549becd8f288c83b",
+      "manifestDigest": "3628a64c95bd2396964b7eeec792b028cc24745d2ce4cfb8ca52881e4b978f95"
     },
     {
       "repository": "satorusaka/haku-arcane",
       "title": "Arcane",
-      "version": "1.3.2",
-      "commit": "c0767e7c6096f732c2daddcfcf4da07c27a3b5e8",
-      "manifestDigest": "eced07487f41cbe7b4a9895014e4e43e8589d96c68d7f7be0609b605c2b61cef"
+      "version": "1.4.0",
+      "commit": "179f1564d694f78a7def01ac531d072180036232",
+      "manifestDigest": "07a584209f939d527e9e16ec17422a0cf86adabf6897136d0f9f6741f20991ca"
     },
     {
       "repository": "satorusaka/haku-jellyfin",
       "title": "Jellyfin",
-      "version": "1.0.3",
-      "commit": "08c325fe3249c901e246ab36f154602ab040bafe",
-      "manifestDigest": "dba22af2da39ebefb4e892288911c7e9ab19e571fc45f8d871574b6aa54a0b1f"
+      "version": "1.1.0",
+      "commit": "63d42c06922a0454e91b92dcf4a53632603f2dc5",
+      "manifestDigest": "d0daf03d80e39c74916020be475327d112ae8dc308513996df1e5e37d53c12fa"
     },
     {
       "repository": "satorusaka/haku-uptime-kuma",
       "title": "Uptime Kuma",
-      "version": "1.0.5",
-      "commit": "92a4472c91b742eccc842197d4cd2134bf81a165",
-      "manifestDigest": "32e9bf3f0a29ae1c238cc07a24d3d93b1a0afe6ecc57c052e8a633f2a722e1c8"
+      "version": "1.1.0",
+      "commit": "93f771b13b9664666885886ab73dede0a5d94df9",
+      "manifestDigest": "5d4cb14d74b2d17770675529cee58b6187818f05015eb6bdff608d7371ad31ec"
     },
     {
       "repository": "satorusaka/haku-seerr",
       "title": "Seerr",
-      "version": "1.0.2",
-      "commit": "15f4821a4b704508a7c4533663f41fe28b31b8bc",
-      "manifestDigest": "4d894ecd69e9c09a1e55122945dffec94b7d98ac88c891352d4d0e687c37f2cd"
+      "version": "1.1.0",
+      "commit": "c51083967a596a5c8849080d0aedf62955eaf892",
+      "manifestDigest": "fdf022eeab6300d90ef239816de0cc7e05d54f64f648cb749a3b0969e64d22b5"
     },
     {
       "repository": "satorusaka/haku-synology",
       "title": "Synology",
-      "version": "1.0.2",
-      "commit": "97442caf2dd60114dc724b9d02ad8ec439671260",
-      "manifestDigest": "a959f6bbe3b0d412cadf2400dbf330142e31bfd87fd6f46e33d107c3eb6e6690"
+      "version": "1.1.0",
+      "commit": "97095c09d6dfa7a469b32a198abf8279d85da4cc",
+      "manifestDigest": "b522425ee0e5ab51a602e8ac1366f3122294c2f1671fb3f808ed5e9c8f431fc3"
     },
     {
       "repository": "satorusaka/haku-qui",
       "title": "qui",
-      "version": "1.0.2",
-      "commit": "1e6ddf8af00488306b9e45725a9c4c28ca2ff3fe",
-      "manifestDigest": "ca4075570a2dad579d82a09d4584d21a5096ed2da03f83e2af6009bb83421691"
+      "version": "1.1.0",
+      "commit": "9735492e1ce5550cdb09349e653646a1026b2e03",
+      "manifestDigest": "78064b64f19b1c07821ea3c0861ef9df5941816033ad96db4ef556ced698a913"
     },
     {
       "repository": "satorusaka/haku-emby",
       "title": "Emby",
-      "version": "1.0.1",
-      "commit": "562fc628f47e0b22040d69e8644159dd1a494185",
-      "manifestDigest": "6e5650a7f0630791b9364c772406d6783855f098dd03c61f993783d201d809d4"
+      "version": "1.1.0",
+      "commit": "04587ea6cf6830813ab8ef21c5328d2fe10c3ba0",
+      "manifestDigest": "e8f5ed1c9cf3b9c1b173885dc7c72120a523982b1dcde45026b5e49acf3fdb2f"
     },
     {
       "repository": "satorusaka/haku-plex",
       "title": "Plex",
-      "version": "1.1.1",
-      "commit": "9a5c802ae586faebbd6381bdaa50c30d028bbb3f",
-      "manifestDigest": "2340a16764a80a4d080a8036477e16c9f175d1110ba47b4238ca2ba7e64a86ca"
+      "version": "1.2.0",
+      "commit": "c55b09dbad352c99929ce17fc16de066d1602d6d",
+      "manifestDigest": "06db177dc7d7d8e0aa06692c8d5525a1c07a619c3cb87d7173dabbe8cce86724"
     },
     {
       "repository": "satorusaka/haku-anilist",
       "title": "AniList (unofficial)",
-      "version": "1.0.1",
-      "commit": "b26b51da1ca3b0f58c0722488e2b185b1ef87c23",
-      "manifestDigest": "7907066195b6ea5d55cc528b3ad6dc3d925ea2a12dcae5bb514bcbc377726278"
+      "version": "1.1.0",
+      "commit": "9275089baf625bc106ade17d997ba5ab24d1fc6a",
+      "manifestDigest": "2f9c123e3610ef900502d536dcb9c650a409243e78bf1bd38b1cb12ac13ed6ae"
     },
     {
       "repository": "satorusaka/haku-adguard-home",
       "title": "AdGuard Home",
-      "version": "1.0.0",
-      "commit": "7d73627b2e51108deceb9e54724ff1e6e49be746",
-      "manifestDigest": "a020392809ec7a7d418ce8bffac5625a6a292378a7c28166284fe9a9a40bf639"
+      "version": "1.1.0",
+      "commit": "08d4d6b8db26323764d2f80a73c9f7dda800f89f",
+      "manifestDigest": "5526d864159448a4e0ee4e34355e4a07dc4c6ef936835ad056743e2bbe93f27e"
     },
     {
       "repository": "satorusaka/haku-music-assistant",
       "title": "Music Assistant",
-      "version": "1.0.0",
-      "commit": "75146d0576b7adfbbe44280819a47acdfe46ebbb",
-      "manifestDigest": "2f4623e9d1e6b7a997c92f695c0fccd92ab8a7b6ae4359689879656d35cd0f77"
+      "version": "1.1.0",
+      "commit": "a8b690ff58312759aa6ade6546a17df248299d2a",
+      "manifestDigest": "4d58aa65ed7e790c4c021e7c5cb9f6d001860bfaec471c47c1e0f922bc1fe052"
     }
   ]
 }
