@@ -11,44 +11,44 @@
     {
       "repository": "satorusaka/haku-beszel",
       "title": "Beszel",
-      "version": "1.2.0",
-      "commit": "db4fb9f90d5bf377a2c5fbd0549becd8f288c83b",
-      "manifestDigest": "3628a64c95bd2396964b7eeec792b028cc24745d2ce4cfb8ca52881e4b978f95"
+      "version": "1.3.0",
+      "commit": "3ee01c5f8e038ef0aaa903b8747d18fc57f5e818",
+      "manifestDigest": "5b8f9f92b65e901bd4a28b3ed9535c665db28516343a5695ad5e79439c107f51"
     },
     {
       "repository": "satorusaka/haku-arcane",
       "title": "Arcane",
-      "version": "1.4.0",
-      "commit": "179f1564d694f78a7def01ac531d072180036232",
-      "manifestDigest": "07a584209f939d527e9e16ec17422a0cf86adabf6897136d0f9f6741f20991ca"
+      "version": "1.5.0",
+      "commit": "091d2124f1b236eda9f2e2ff02c0e1494c2cfa06",
+      "manifestDigest": "a5e8c44c77e4f94f685dbca7583472a17a273eaec5a37696cd5eb5ab92633513"
     },
     {
       "repository": "satorusaka/haku-jellyfin",
       "title": "Jellyfin",
-      "version": "1.1.0",
-      "commit": "63d42c06922a0454e91b92dcf4a53632603f2dc5",
-      "manifestDigest": "d0daf03d80e39c74916020be475327d112ae8dc308513996df1e5e37d53c12fa"
+      "version": "1.2.0",
+      "commit": "a1b30a723f0a88882512d313dcae3c5b04266c2b",
+      "manifestDigest": "0608b380cda02ce26deed2ac3ce689004b85f9e2046cd0b25234e006963156dc"
     },
     {
       "repository": "satorusaka/haku-uptime-kuma",
       "title": "Uptime Kuma",
-      "version": "1.1.0",
-      "commit": "93f771b13b9664666885886ab73dede0a5d94df9",
-      "manifestDigest": "5d4cb14d74b2d17770675529cee58b6187818f05015eb6bdff608d7371ad31ec"
+      "version": "1.2.0",
+      "commit": "81aa343a15f1451646851f4060ea38af365cee70",
+      "manifestDigest": "382d879a2fa8a27eece644b3cae5a8f171ceb4adac76ec004c43f4b9203e4ef0"
     },
     {
       "repository": "satorusaka/haku-seerr",
       "title": "Seerr",
-      "version": "1.1.0",
-      "commit": "c51083967a596a5c8849080d0aedf62955eaf892",
-      "manifestDigest": "fdf022eeab6300d90ef239816de0cc7e05d54f64f648cb749a3b0969e64d22b5"
+      "version": "1.2.0",
+      "commit": "1365f83dc2281c056c5828f2af1d6afca6ec8128",
+      "manifestDigest": "2f858389cf26269deab732a028f32721f57cea919a4fec103bd2e817bd2227dd"
     },
     {
       "repository": "satorusaka/haku-synology",
       "title": "Synology",
-      "version": "1.1.0",
-      "commit": "97095c09d6dfa7a469b32a198abf8279d85da4cc",
-      "manifestDigest": "b522425ee0e5ab51a602e8ac1366f3122294c2f1671fb3f808ed5e9c8f431fc3"
+      "version": "1.2.0",
+      "commit": "1ea2e139e1fa92be98617d053fdbb2e98079435e",
+      "manifestDigest": "6e75c3463b7270cf118f6406ca092ca95af8c71f39eb2eb81b2e80026cb84657"
     },
     {
       "repository": "satorusaka/haku-qui",
@@ -60,16 +60,16 @@
     {
       "repository": "satorusaka/haku-emby",
       "title": "Emby",
-      "version": "1.1.0",
-      "commit": "04587ea6cf6830813ab8ef21c5328d2fe10c3ba0",
-      "manifestDigest": "e8f5ed1c9cf3b9c1b173885dc7c72120a523982b1dcde45026b5e49acf3fdb2f"
+      "version": "1.2.0",
+      "commit": "367f6240576b838302b3cff8ee465ec5e942eaa1",
+      "manifestDigest": "032d0e8d5c477227036ee16253a0f6fdae226b81baffc8801c53937efcbe5d55"
     },
     {
       "repository": "satorusaka/haku-plex",
       "title": "Plex",
-      "version": "1.2.0",
-      "commit": "c55b09dbad352c99929ce17fc16de066d1602d6d",
-      "manifestDigest": "06db177dc7d7d8e0aa06692c8d5525a1c07a619c3cb87d7173dabbe8cce86724"
+      "version": "1.3.0",
+      "commit": "f981b15deedd7b356ea0838a3c13dfde2ca218cd",
+      "manifestDigest": "099741c7a54561823a908620632a3855e543ea8b320912102d5e59e91800adac"
     },
     {
       "repository": "satorusaka/haku-anilist",
@@ -88,9 +88,9 @@
     {
       "repository": "satorusaka/haku-music-assistant",
       "title": "Music Assistant",
-      "version": "1.1.0",
-      "commit": "a8b690ff58312759aa6ade6546a17df248299d2a",
-      "manifestDigest": "4d58aa65ed7e790c4c021e7c5cb9f6d001860bfaec471c47c1e0f922bc1fe052"
+      "version": "1.2.0",
+      "commit": "f23365736b9ba5379819f67217124975f3ad4744",
+      "manifestDigest": "998f53c2b80f3ea3a8ddcb17c007fd8664411b9dc1d1954175eae777a48cc957"
     }
   ]
 }
